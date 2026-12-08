@@ -4,6 +4,8 @@ Oct 31, 2026 · Harman
 
 Test results and screenshots are in [EVIDENCE.md](EVIDENCE.md).
 
+The incident runbook for risky and compromised users is in [risk-response/RISKY-USER-RUNBOOK.md](risk-response/RISKY-USER-RUNBOOK.md).
+
 ## Purpose
 
 This baseline protects every sign-in to a Microsoft Entra ID tenant with 10 Conditional Access policies, grouped by persona instead of by request.
@@ -82,7 +84,7 @@ Every new policy starts in report-only mode, is tested with the What If tool and
 | CA401 | Design only | Needs approved guest apps |
 | CA900 | Design only | Needs Workload Identities Premium licence |
 
-Before the P2 trial ends around November 30, 2026, enforced policies go back to report-only or off.
+Before the lab's premium licence ends, enforced policies go back to report-only or off.
 
 ## Roadmap
 
